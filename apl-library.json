@@ -1,0 +1,20 @@
+{
+  "name": "qiskit_finance",
+  "package": "qiskit-finance",
+  "version": "1.0.0",
+  "title": "مكتبة qiskit_finance — مكتبة qiskit_finance للغة APL للغة APL",
+  "description": "مكتبة qiskit_finance للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_finance.",
+  "entry": "qiskit_finance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qiskit-finance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qiskit_finance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_finance"
+}
